@@ -1,6 +1,7 @@
-telethon
-python-dotenv
-pytz
-google-generativeai
-yt-dlp
-googletrans==4.0.0-rc1
+telethon==1.28.5
+
+pytz==2023.3
+
+aiohttp==3.8.5
+
+google-generativeai==0.3.0
