@@ -1,2 +1,6 @@
 telethon
 python-dotenv
+pytz
+google-generativeai
+yt-dlp
+googletrans==4.0.0-rc1
