@@ -574,7 +574,7 @@ class TelegramUserBot:
             """تفعيل الاسم الوقتي"""
             country = event.pattern_match.group(1) or "🇮🇶"
             
-                    """لعبة الأسس"""
+            """لعبة الأسس"""
             emojis = ["🍎", "🍌", "🍒", "🍇", "🍉", "🍑", "🍋", "🥭"]
             await event.edit("🏁 **استعد...**")
             await asyncio.sleep(1)
